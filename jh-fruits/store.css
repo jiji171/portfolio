@@ -1,0 +1,250 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #FFF9EE;
+
+}
+
+h1 {
+    font-size: 1.7em;
+    margin: 0;
+}
+
+h1 a {
+    color: #1f3326;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.site-header {
+    width: 100%;
+
+}
+
+.GNB-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding: 0 24px;
+    box-sizing: border-box;
+    height: 96px;
+
+}
+
+.GNB {
+    flex: 1;
+    margin: 0 40px;
+    display: block;
+}
+
+
+
+.site-top {
+    display: flex;
+    justify-content: center;
+    gap: 8vw;
+    margin: 0;
+    padding: 0;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+.site-top>li {
+    list-style: none;
+}
+
+.hamburger {
+    width: 52px;
+    height: 52px;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    background-color: #1f3326;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-top {
+    display: inline-block;
+    background-color: #1f3326;
+    color: white;
+    border: solid black 1px;
+    border-radius: 99px;
+    padding: 18px 24px;
+}
+
+.hamburger:hover {
+    transform: scale(1.1);
+    background-color: #45634b;
+}
+
+.hamburger span {
+    width: 22px;
+    height: 2px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.hero-container {
+    display: flex;
+    min-height: calc(100vh - 96px);
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #FFF9EE;
+}
+
+.hero-left {
+    display: flex;
+    width: 45%;
+    justify-content: flex-start;
+
+
+}
+
+.hero-right {
+    display: flex;
+    width: 55%;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.hero-right img {
+    display: block;
+    width: clamp(450px, 52vw, 1400px);
+    height: auto;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(17px, 1.1vw, 34px);
+    padding: 10px 3vw;
+    justify-content: center;
+    align-items: flex-start;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+.top-sub {
+    font-size: clamp(15px, 1vw, 30px);
+    font-weight: bold;
+    color: #C74713;
+    padding-bottom: 2vw;
+}
+
+.title {
+    font-size: clamp(48px, 3vw, 96px);
+    color: #233D2B;
+    padding-top: 1vw;
+}
+
+.middle-p {
+    font-size: clamp(20px, 1.2vw, 40px);
+    color: #233D2B;
+    font-weight: bold;
+    padding-top: 3vw;
+}
+
+.hero-tx {
+    font-weight: 400;
+    color: #233D2B;
+    padding-bottom: 1vw;
+    font-size: clamp(15px, 1.2vw, 36px);
+    word-break: keep-all;
+    overflow-wrap: break-word;
+
+}
+
+.open-btn {
+    background-color: #233D2B;
+    border-radius: 999px;
+    padding: 15px 25px;
+    outline: none;
+    border: 3px solid transparent;
+
+}
+
+.open-btn a {
+    color: white;
+
+}
+
+.open-btn:hover {
+    border: solid orange 3px;
+    outline: #233D2B;
+}
+
+@media(max-width:768px) {
+    .hamburger{
+        display:flex;
+    }
+
+    .GNB-container {
+        position: relative;
+        height: 70px;
+        padding: 0 16px;
+
+
+    }
+
+    .btn-top {
+        display: none;
+    }
+
+    .GNB {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        margin: 0;
+        background-color: white;
+        border: solid #1f3326 2px;
+        z-index: 100;
+        padding: 20px 0;
+
+    }
+
+    .GNB.active {
+        display: block;
+    }
+
+    .site-top {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .hero-container{
+        display:flex;
+        flex-direction:column;
+        padding: 20px 16px;
+    }
+
+    .hero-left, .hero-right{
+        width:100%;
+        justify-content: center;
+    }
+    .hero-right img{
+        width:100%;
+        margin-top:1.5em;
+    }
+}

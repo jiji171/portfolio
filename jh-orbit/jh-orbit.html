@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JH-Orbit</title>
+    <link rel="stylesheet" href="jh-orbit.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    
+</head>
+
+<body>
+    <header class="body-top">
+        <div class="top-container">
+            <div class="hyper-home">
+                <h1><a href="JH-Orbit.html"> JH-Orbit</a></h1>
+            </div>
+            <nav class="gnb">
+                <ul class="top-ul">
+                    <li class="top-li"> <a href="#"> 제품</a></li>
+                    <li class="top-li"> <a href="#"> 솔루션</a></li>
+                    <li class="top-li"> <a href="#"> 요금제</a></li>
+                    <li class="top-li"> <a href="#"> 리소스</a></li>
+                    <li class="top-li nav-login"> <a href="#"> 로그인 </a></li>
+                    <li class="top-li"><a href="#" class="qn"> 도입 문의 ↗</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-page">
+            <div class="top-sub"> NEW · 팀을 위한 AI 에이전트, JH-Orbit</div>
+            <div class="hero-title" data-aos="zoom-in" data-aos-duration="1000"> 일의 가능성을 넓히는 AI,<br>
+                팀의 성과로 연결되다.</div>
+            <div class="hero-sub">
+                흩어진 지식은 하나로, 반복되는 업무는 자동으로.<br>
+                JH-Orbit과 함께 팀이 가장 잘하는 일에 집중하세요.
+            </div>
+            <div class="hero-a-button">
+                <a href="#" class="sub-left">우리 팀에 도입하기 ↗</a>
+                <a href="#" class="sub-right">제품 둘러보기 →</a>
+            </div>
+
+            <div class="hero-bottom-p">
+                <p>우리 팀의 업무에 맞춘 도입 상담을 받아보세요. </p>
+            </div>
+
+            <div class="orbit-container">
+                <div class="orbit-left">
+                    <p class="box-top"> JH-Orbit </p>
+                    <p class="box-p"> JH-Orbit<br>WORKSPACE</p>
+                    <ul class="button-container">
+                        <li><button type="button" class="nav-btn active" data-target="workspace">워크스페이스</button></li>
+                        <li><button type="button" class="nav-btn" data-target="library">지식 라이브러리</button></li>
+                        <li><button type="button" class="nav-btn" data-target="ai">AI 에이전트</button></li>
+                        <li><button type="button" class="nav-btn" data-target="workflow">워크플로</button></li>
+                        <li class="button-bottom"><button type="button" class="nav-btn" data-target="setting">설정 및
+                                멤버관리</button></li>
+                        <li class="bottom-logo">TEAM PLAN</li>
+                    </ul>
+                </div>
+
+                <div class="orbit-right">
+                    <!--워크스페이스-->
+                    <div class="work-page active" id="workspace">
+                        <div class="orbit-right-top">
+                            <h2 class="orbit-title">워크스페이스</h2>
+                            <p class="orbit-desc">제품 미리보기 · 예시 데이터</p>
+                        </div>
+                        <div class="work-body">
+                            <div class="work-left">
+                                <h2 class="work-h2"> 좋은 아침이에요, 지형님.</h2>
+                                <p class="work-p">오늘도 중요한 일에만 집중하세요.</p>
+
+                                <div class="hero-prompt">
+                                    <p class="prompt-label">JH-Orbit에게 무엇이든 물어보세요</p>
+                                    <p class="prompt-text">이번 주 프로젝트 진행 상황을 요약해 줘</p>
+                                </div>
+
+                                <h3 style="font-size:1em;">내 워크플로</h3>
+                                <div class="work-card">
+                                    <div class="work-card-text">
+                                        <p class="work-card-title">주간 보고서 작성</p>
+                                        <p class="work-card-desc">매주 월요일 · 오전 9:00</p>
+                                    </div>
+                                    <div class="work-card-status">실행 중</div>
+                                </div>
+                                <div class="bottom-box">
+                                    <div class="bottom-text">
+                                        <p class="bottom-title">고객 피드백 분석</p>
+                                        <p class="bottom-desc">새로운 응답이 등록되면 </p>
+                                    </div>
+                                    <div class="bottom-right">실행 중</div>
+                                </div>
+                            </div>
+                            <div class="right-img">
+                                <img src="ai-activity.png" alt="이미지">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 지식 라이브러리 -->
+                    <div class="work-page active-off" id="library">
+                        <div class="orbit-right-top">
+                            <div class="library-top">
+                                <h2 class="orbit-title">워크스페이스 <span class="btn-name">/ 지식 라이브러리</span></h2>
+                            </div>
+                            <p class="orbit-desc">제품 미리보기 · 예시 데이터</p>
+                        </div>
+                        <div class="title-L">
+                            <div class="title-between">
+                                <h2 class="library-title">지식 라이브러리</h2>
+                                <button type="button" class="btn-add" data-target="plus-I">+ 지식 추가</button>
+                            </div>
+                            <p class="library-desc">팀의 문서와 도구를 연결해 AI가 참고할 지식을 관리하세요.</p>
+                        </div>
+                        <div class="stat-bar">
+                            <div class="stat-item">
+                                <img src="fileimg.png" alt="이미지">
+                                <div class="stat-text">
+                                    <p class="stat-title"><span>5</span>등록된 자료</p>
+                                    <p class="stat-bottom">워크스페이스 전체</p>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <img src="vector.png" alt="이미지">
+                                <div class="stat-text">
+                                    <p class="stat-title"> <span>3</span>연결된 도구</p>
+                                    <p class="stat-bottom">Notion · Drive · Slack</p>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <img src="circleimg.png" alt="이미지">
+                                <div class="stat-text">
+                                    <p class="stat-title"><span>2</span>동기화 확인</p>
+                                    <p class="stat-bottom">동기화 중 1 · 확인 필요 1</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="section-title">등록된 자료 <span>5</span></p>
+                        <div class="input-container">
+                            <div class="search-container">
+                                <img src="search.png" alt="">
+                                <input type="text" class="search-input" placeholder="자료 이름 검색" aria-label="자료 이름 검색">
+                            </div>
+                            <div class="select-group">
+                                <select name="all-l" class="select-state">
+                                    <option value="all">모든 출처</option>
+                                </select>
+                                <select name="state-M" class="select-state">
+                                    <option value="all">모든 상태</option>
+                                </select>
+                                <select name="update-R" class="select-state">
+                                    <option value="recent">최근 업데이트</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <table class="main-table">
+                            <thead>
+                                <tr>
+                                    <th class="top-th">자료 이름</th>
+                                    <th class="top-th">출처</th>
+                                    <th class="top-th">상태</th>
+                                    <th class="top-th">최근 업데이트</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="data-name">
+                                            <div class="td-img"><img src="fileimg.png" alt="이미지"></div>
+                                            <div class="td-text">
+                                                <p class="td-title">고객 피드백 채널</p>
+                                                <p class="td-desc">고객 성공팀</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="td-category">Slack</td>
+                                    <td class="td-status"><span class="badge-blue">동기화 중</span></td>
+                                    <td class="td-date">12.03.오전 9:20</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="data-name">
+                                            <div class="td-img"><img src="fileimg.png" alt="이미지"></div>
+                                            <div class="td-text">
+                                                <p class="td-title">고객 온보딩 가이드</p>
+                                                <p class="td-desc">고객 성공팀</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="td-category">Notion</td>
+                                    <td class="td-status"><span class="badge-green">동기화 완료</span></td>
+                                    <td class="td-date">12.03. 오전 9:12</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="data-name">
+                                            <div class="td-img"><img src="fileimg.png" alt="이미지"></div>
+                                            <div class="td-text">
+                                                <p class="td-title">제품 FAQ</p>
+                                                <p class="td-desc">제품팀</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="td-category">Notion</td>
+                                    <td class="td-status"><span class="badge-green">동기화 완료</span></td>
+                                    <td class="td-date">12.03.오전 8:45</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="data-name">
+                                            <div class="td-img"><img src="fileimg.png" alt="이미지"></div>
+                                            <div class="td-text">
+                                                <p class="td-title">2026년 4분기 프로젝트 계획</p>
+                                                <p class="td-desc">운영팀</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="td-category">Google Drive</td>
+                                    <td class="td-status"><span class="badge-green">동기화 완료</span></td>
+                                    <td class="td-date">12.02. 오후 4:18</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="data-name">
+                                            <div class="td-img"><img src="fileimg.png" alt="이미지"></div>
+                                            <div class="td-text">
+                                                <p class="td-title">브랜드 가이드 v2</p>
+                                                <p class="td-desc">마케팅팀</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="td-category">Google Drive</td>
+                                    <td class="td-status"><span class="badge-yellow">확인 필요</span></td>
+                                    <td class="td-date">12.01. 오후 2:30</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!--AI 에이전트 -->
+                    <div class="work-page active-off" id="ai">
+                        <div class="orbit-right-top">
+                            <div class="library-top">
+                                <h2 class="orbit-title">워크스페이스 <span class="btn-name">/ AI 에이전트</span></h2>
+                            </div>
+                            <p class="orbit-desc">제품 미리보기 · 예시 데이터</p>
+                        </div>
+                        <div class="title-L">
+                            <div class="title-between">
+                                <h2 class="library-title">AI 에이전트</h2>
+                                <button type="button" class="btn-add" data-target="plus-agent">+ 에이전트 만들기</button>
+                            </div>
+                            <p class="library-desc">팀의 지식을 활용해 역할별로 일하는 AI 동료를 구성하고 관리하세요</p>
+                        </div>
+
+                        <p class="section-title">우리 팀 에이전트 <span>3</span></p>
+                        <div class="input-container">
+                            <div class="search-container">
+                                <img src="search.png" alt="">
+                                <input type="text" class="search-input" placeholder="자료 이름 검색" aria-label="자료 이름 검색">
+                            </div>
+                            <div class="select-group">
+                                <select name="all-l" class="select-state">
+                                    <option value="all">모든 상태</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="agent-container">
+                            <div class="agent-card">
+                                <div class="agent-card-top">
+                                    <img src="chart.png" alt="img">
+                                    <span>사용 가능</span>
+                                </div>
+                                <div class="agent-card-body">
+                                    <h3 class="agent-title">리서치 에이전트</h3>
+                                    <p class="agent-desc">팀 문서를 바탕으로 시장 동향과 프로젝트 진행 상황을 요약해요.</p>
+                                </div>
+                                <div class="agent-card-bottom">
+                                    <p class="agent-desc">참고 지식</p>
+                                    <div class="refer-file">
+                                        <img src="small_file.png" alt="img">
+                                        <p class="refer-text">2026년 4분기 프로젝트 계획</p>
+                                    </div>
+                                    <div class="agent-box">
+                                        <div class="btn-test">
+                                            <img src="play.png" alt="img">
+                                            <p class="refer-text">테스트</p>
+                                        </div>
+                                        <div class="btn-setting">
+                                            <p class="refer-text">설정</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="agent-card">
+                                <div class="agent-card-top">
+                                    <img src="pen.png" alt="img">
+                                    <span style="color:#657086; background-color: #F6F8FC;">초안</span>
+                                </div>
+                                <div class="agent-card-body">
+                                    <h3 class="agent-title">콘텐츠 에이전트</h3>
+                                    <p class="agent-desc">브랜드 가이드에 맞춰 캠페인 문구와 콘텐츠 초안을 만들어요.</p>
+                                </div>
+                                <div class="agent-card-bottom">
+                                    <p class="agent-desc">참고 지식</p>
+                                    <div class="refer-file">
+                                        <img src="small_file.png" alt="img">
+                                        <p class="refer-text">브랜드 가이드v2</p>
+                                    </div>
+                                    <div class="agent-box">
+                                        <div class="btn-test">
+                                            <img src="smallpen.png" alt="img">
+                                            <p class="refer-text">이어서 설정</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="agent-card">
+                                <div class="agent-card-top">
+                                    <img src="coment.png" alt="img">
+                                    <span>사용 가능</span>
+                                </div>
+                                <div class="agent-card-body">
+                                    <h3 class="agent-title">고객 지원 에이전트</h3>
+                                    <p class="agent-desc">제품 FAQ와 온보딩 문서를 참고해 고객 문의 답변을 작성해요.</p>
+                                </div>
+                                <div class="agent-card-bottom">
+                                    <p class="agent-desc">참고 지식</p>
+                                    <div class="refer-file">
+                                        <img src="small_file.png" alt="img">
+                                        <p class="refer-text">제품 FAQ 외 1개</p>
+                                    </div>
+                                    <div class="agent-box">
+                                        <div class="btn-test">
+                                            <img src="play.png" alt="img">
+                                            <p class="refer-text">테스트</p>
+                                        </div>
+                                        <div class="btn-setting">
+                                            <p class="refer-text">설정</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="work-page active-off" id="workflow">
+                        <div class="orbit-right-top">
+                            <div class="library-top">
+                                <h2 class="orbit-title">워크스페이스 <span class="btn-name">/ 워크플로</span></h2>
+                            </div>
+                            <p class="orbit-desc">제품 미리보기 · 예시 데이터</p>
+                        </div>
+                        <div class="title-L">
+                            <div class="title-between">
+                                <h2 class="library-title">워크플로</h2>
+                                <button type="button" class="btn-add" data-target="plus-agent">+ 워크플로 만들기</button>
+                            </div>
+                            <p class="library-desc">반복 업무를 자동화하고, 다음 실행과 최근 실행 결과를 확인하세요.</p>
+                        </div>
+
+                        <p class="section-title">내 워크플로 <span>4</span></p>
+                        <div class="input-container">
+                            <div class="search-container">
+                                <img src="search.png" alt="">
+                                <input type="text" class="search-input" placeholder="자료 이름 검색" aria-label="자료 이름 검색">
+                            </div>
+                            <div class="select-group">
+                                <select name="all-l" class="select-state">
+                                    <option value="all">모든 상태</option>
+                                </select>
+                                <select name="all-l" class="select-state">
+                                    <option value="recent">최근 실행순</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <table class="workflow-table">
+                            <thead>
+                                <tr>
+                                    <th class="top-th">워크플로 이름</th>
+                                    <th class="top-th">트리거</th>
+                                    <th class="top-th">상태</th>
+                                    <th class="top-th">다음 실행</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="data-name">
+                                            <div class="td-img"><img src="square.png" alt="이미지"></div>
+                                            <div class="td-text">
+                                                <p class="td-title">고객 피드백 분석</p>
+                                                <p class="td-desc">응답 분류 → 인사이트 저장</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="td-category">새로운 응답이 등록되면</td>
+                                    <td class="td-status"><span class="badge-green">실행 중</span></td>
+                                    <td class="td-date">이벤트 대기</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="data-name">
+                                            <div class="td-img"><img src="square.png" alt="이미지"></div>
+                                            <div class="td-text">
+                                                <p class="td-title">주간 보고서 작성</p>
+                                                <p class="td-desc">프로젝트 요약 → Slack 공유</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="td-category">매주 월요일 · 오전 9:00</td>
+                                    <td class="td-status"><span class="badge-green">실행 중</span></td>
+                                    <td class="td-date">12.07.오전 9:00</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="data-name">
+                                            <div class="td-img"><img src="square.png" alt="이미지"></div>
+                                            <div class="td-text">
+                                                <p class="td-title">고객 문의 분류</p>
+                                                <p class="td-desc">우선순위 분류 → 담당자 알림</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="td-category">새 문의가 접수되면</td>
+                                    <td class="td-status"><span class="badge-yellow">일시 중지</span></td>
+                                    <td class="td-date">—</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="data-name">
+                                            <div class="td-img"><img src="square.png" alt="이미지"></div>
+                                            <div class="td-text">
+                                                <p class="td-title">월간 콘텐츠 요약</p>
+                                                <p class="td-desc">문서 요약 → Notion 저장</p>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="td-category">새 문의가 접수되면</td>
+                                    <td class="td-status"><span class="badge-gray">초안</span></td>
+                                    <td class="td-date">—</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <div class="recent-title">
+                            <p class="r-title">최근 실행</p>
+                            <p class="my-recent"><a href="#"> 실행 기록 보기 →</a></p>
+                        </div>
+                        <div class="recent-box-container">
+                            <div class="recent-box" id="recent-box-first">
+                                <div class="recent-row-img">
+                                    <img src="check.png" alt="check">
+                                    <p class="recent-row">고객 피드백 분석</p>
+                                </div>
+                                <p class="recent-date">12. 03. 오전 9:16<span class="badge-green">성공</span></p>
+
+                            </div>
+                            <div class="recent-box" id="recent-box-sec">
+                                <div class="recent-row-img">
+                                    <img src="check.png" alt="check">
+                                    <p class="recent-row">주간 피드백 분석</p>
+                                </div>
+                                <p class="recent-date">11. 30. 오전 9:00<span class="badge-green">성공</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="work-page active-off" id="setting">
+                        <div class="orbit-right-top">
+                            <div class="library-top">
+                                <h2 class="orbit-title">워크스페이스 <span class="btn-name">/ 설정 및 멤버관리</span></h2>
+                            </div>
+                            <p class="orbit-desc">제품 미리보기 · 예시 데이터</p>
+                        </div>
+                        <div class="section-header">
+                            <div class="title-between">
+                                <h2 class="library-title">설정 및 멤버관리</h2>
+                                <button type="button" class="btn-add" data-target="plus-agent">+ 멤버 초대</button>
+                            </div>
+                            <p class="library-desc">워크스페이스 정보와 팀원의 접근 권한을 한곳에서 관리하세요.</p>
+                        </div>
+                        <h4 class="workset-title">워크스페이스 설정</h4>
+                        <div class="workset-setting-box">
+                            <div class="workset-row">
+                                <div class="workset-icon"><img src="vector.png" alt="vector"></div>
+                                <div class="workset-row-box">
+                                    <p class="workset-text">워크스페이스 이름</p>
+                                    <p class="workset-desc">JH-Orbit Workspace</p>
+                                </div>
+                                <div class="workset-btn">
+                                    <button type="button" class="change-name-btn">이름 변경</button>
+                                </div>
+                            </div>
+                            <div class="workset-row">
+                                <div class="workset-icon"><img src="clock.png" alt="clock"></div>
+                                <div class="workset-row-box">
+                                    <p class="workset-text">시간대</p>
+                                    <p class="workset-desc">서울 (UTC+09:00)</p>
+                                </div>
+                                <div class="workset-btn">
+                                    <button type="button" class="change-name-btn">시간대 변경</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="section-title">멤버 관리 <span>4</span></p>
+                        <div class="input-container">
+                            <div class="search-container">
+                                <img src="search.png" alt="">
+                                <input type="text" class="search-input" placeholder="자료 이름 검색" aria-label="자료 이름 검색">
+                            </div>
+                            <div class="select-group">
+                                <select name="all-r" class="select-state">
+                                    <option value="all">모든 역할</option>
+                                </select>
+                                <select name="all-s" class="select-state">
+                                    <option value="state">모든 상태</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <table class="member-table">
+                            <thead>
+                                <tr>
+                                    <th class="top-th">이름</th>
+                                    <th class="top-th">이메일</th>
+                                    <th class="top-th">역할</th>
+                                    <th class="top-th">상태</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td>
+                                    <div class="td-text">
+                                        <p class="td-title">정지형</p>
+                                        <p class="td-desc">나</p>
+                                    </div>
+                                </td>
+                                <td class="td-email">jihyeong@example.com</td>
+                                <td class="td-role">
+                                    <select class="select-box">
+                                        <option>소유자</option>
+                                    </select>
+                                </td>
+                                <td class="td-member-state"><span class="badge-green">활성</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="td-text">
+                                        <p class="td-title">김민철</p>
+                                        <p class="td-desc">운영팀</p>
+                                    </div>
+                                </td>
+                                <td class="td-email">minmin@example.com</td>
+                                <td class="td-role">
+                                    <select class="select-box">
+                                        <option>관리자</option>
+                                    </select>
+                                </td>
+                                <td class="td-member-state"><span class="badge-green">활성</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="td-text">
+                                        <p class="td-title">김민서</p>
+                                        <p class="td-desc">고객 성공팀</p>
+                                    </div>
+                                </td>
+                                <td class="td-email">minseo@example.com</td>
+                                <td class="td-role">
+                                    <select class="select-box">
+                                        <option>멤버</option>
+                                    </select>
+                                </td>
+                                <td class="td-member-state"><span class="badge-green">활성</span></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="td-text">
+                                        <p class="td-title">이도현</p>
+                                        <p class="td-desc">마케팅팀</p>
+                                    </div>
+                                </td>
+                                <td class="td-email">dodo@example.com</td>
+                                <td class="td-role">
+                                    <select class="select-box">
+                                        <option>멤버</option>
+                                    </select>
+                                </td>
+                                <td class="td-member-state"><span class="badge-yellow">초대 대기</span></td>
+                            </tr>
+                            </tbody>
+
+                        </table>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: false,
+            duration: 1000,
+        });
+    </script>
+    <script src="jh-orbit.js"></script>
+</body>
+
+</html>

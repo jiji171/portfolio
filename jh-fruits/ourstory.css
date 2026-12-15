@@ -1,0 +1,282 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #EFF0DA;
+}
+
+h1 {
+    font-size: 1.7em;
+    margin: 0;
+}
+
+h1 a {
+    color: #1f3326;
+}
+
+a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.site-header {
+    width: 100%;
+
+}
+
+.GNB-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+    box-sizing: border-box;
+    height: 96px;
+    background-color: white;
+}
+
+
+.GNB {
+    flex: 1;
+    margin: 0 40px;
+
+}
+
+.site-top {
+    display: flex;
+    justify-content: center;
+    gap: 8vw;
+    margin: 0;
+    padding: 0;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+.site-top>li {
+    list-style: none;
+}
+
+.hamburger {
+    width: 52px;
+    height: 52px;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    background-color: #1f3326;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-top {
+    display: inline-block;
+    background-color: #1f3326;
+    color: white;
+    border: solid black 1px;
+    border-radius: 99px;
+    padding: 18px 24px;
+}
+
+.hamburger:hover {
+    transform: scale(1.1);
+    background-color: #45634b;
+}
+
+.hamburger span {
+    width: 22px;
+    height: 2px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+
+.top-name a {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.top-name a:hover {
+    transform: scale(1.2);
+}
+
+.hero-sec {
+    display: flex;
+    width: 100%;
+    height: calc(100vh - 96px);
+    box-sizing: border-box;
+}
+
+.hero-sec1 {
+    flex: 1.5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+    min-width: 0;
+}
+
+.hero-sec1 img {
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    aspect-ratio: 620 / 512;
+    border-radius: 16px;
+}
+
+.hero-sec2 {
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    min-width: 0;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    font-weight: 800;
+    line-height: 1.25;
+    color: #1f3326;
+    gap: clamp(16px, 1.8vw, 48px);
+}
+
+.hero-p {
+    font-size: clamp(12px, 0.9vw, 19px);
+    font-weight: 800;
+    letter-spacing: 0.05em;
+
+}
+
+.hero-h1 {
+    font-size: clamp(32px, 4.5vw, 64px);
+    line-height: 1.5em;
+
+}
+
+.bottom-text1 {
+    font-size: clamp(15px, 1vw, 19px);
+
+}
+
+.bottom-text2 {
+    font-size: clamp(15px, 1.1vw, 19px);
+
+}
+
+.bottom-text3 {
+    font-size: clamp(15px, 1.1vw, 19px);
+
+}
+.swiper{
+
+        width:85%;
+        max-width:1000px;
+        margin:0 auto;
+
+    }
+
+    .swiper img{
+        width:100%;
+        border-radius: 15px;
+    }
+
+@media(max-width:768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .GNB.active {
+        display: block;
+    }
+
+    .GNB-container {
+        position: relative;
+        height: 70px;
+        padding: 0 16px;
+    }
+
+    .btn-top {
+        display: none;
+    }
+
+    .GNB {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: white;
+         border:solid #1f3326 2px;
+        margin: 0;
+        z-index: 100;
+        padding: 20px 0;
+    }
+
+    .site-top {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .hero-sec {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        padding-top: 100px;
+        padding-bottom: 20px;
+    }
+
+    .hero-sec1 {
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        padding:0 16px;
+
+    }
+
+    .hero-sec1 img {
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .hero-sec2 {
+        align-items: center;
+        text-align: center;
+        height: auto;
+    }
+
+    
+    .hero-sec1{
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        margin:0 auto;
+        
+    }
+    .swiper{
+        display:flex;
+        width:100%;
+        max-width: 500px !important;
+        justify-content:center;
+        align-items:center;
+        margin:0 auto;
+    }
+    .swiper img{
+        width:100% !important;
+        height:auto;
+        object-fit: cover;
+        display:block;
+    }
+
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JH-STORY</title>
+    <link rel="stylesheet" href="ourstory.css">
+    <link rel="stylesheet" href="jh-footer.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <script src="ourstory.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="GNB-container">
+            <h1> <a href="jh-fruits.html"> JH-과일음료</a></h1>
+
+            <nav class="GNB">
+                <ul class="site-top">
+                    <li class="top-name"> <a href="ourstory.html"> OUR STORY </a></li>
+                    <li class="top-name"> <a href="season-menu.html" > 시즌 메뉴 </a></li>
+                    <li class="top-name"> <a href="store.html" > 매장 안내 </a> </li>
+                </ul>
+            </nav>
+            <button class="hamburger" aria-label="메뉴열기">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="#" class="btn-top"> 오늘의 한 잔 만나기 </a>
+
+        </div>
+    </header>
+    <main>
+        <section class="hero-sec">
+
+            <div class="hero-sec1">
+                <div class="swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="ourpic.png" alt="이미지1">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="fruits-1.png" alt="이미지2">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="fruits-2.png" alt="이미지3">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="fruits-3.png" alt="이미지4">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="fruits-4.png" alt="이미지5">
+                        </div>
+
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+
+            </div>
+
+            <div class="hero-sec2">
+                <div class="hero-text">
+                    <p class="hero-p"> A LITTLE FRUIT, A BETTER DAY.</p>
+                    <h1 class="hero-h1">좋은 하루는<br>좋은 과일에서.</h1>
+                    <p class="bottom-text1">우리가 만드는 건 단순한 음료가 아니에요.<br>
+                        바쁜 일상에 건네는 작고 싱그러운 쉼표죠.</p>
+                    <p class="bottom-text2">계절이 바뀌면 가장 맛있는 과일도 달라지니까.<br>
+                        오늘의 과일은 제철의 맛을 골라<br> 한 잔에 정성껏 담아냅니다.</p>
+                    <p class="bottom-text3">과일에 진심인 우리 이야기</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="f-top">
+            <h1 class="f-title">오늘의 과일</h1>
+            <p class="f-sub">브랜드 이야기 / 시즌 메뉴 / 매장 안내</p>
+        </div>
+        <div class="f-middle">
+            <p class="f-text">과일 한 잔으로, 오늘을 더 싱그럽게.</p>
+        </div>
+        <div class="f-bottom">
+            <p class="copybottom">
+                © TODAY’S FRUIT. ALL RIGHTS RESERVED.
+            </p>
+            <p class="copybottom-right">디자인 초안 · 가게명, 메뉴, 가격 및 공간 이미지는 예시입니다.</p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper('.swiper', {
+            loop:true,
+            autoplay:{
+                delay:4000,
+                disableOnInteraction:false,
+            },
+            pagination:{
+                el:'.swiper-pagination',
+                clickable:true,
+            },
+            navigation:{
+                prevEl:'.swiper-button-prev',
+                nextEl:'.swiper-button-next',
+            },
+        })
+    </script>
+</body>
+
+</html>
