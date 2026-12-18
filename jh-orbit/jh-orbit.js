@@ -19,3 +19,32 @@ const gnb = document.querySelector('.gnb')
 hamburger.addEventListener('click', ()=>{
     gnb.classList.toggle('active');
 });
+
+const mbtn = document.querySelectorAll('.btn-add');
+const modal = document.querySelectorAll('.modal-wrap');
+const closebtn = document.querySelectorAll('.modal-close-btn');
+
+mbtn.forEach((btn) => {
+    btn.addEventListener('click', () =>{
+        const modalId = btn.dataset.target;
+
+        if(modalId){
+            modal.forEach((newpage) => newpage.classList.remove('active'));
+            document.getElementById(modalId).classList.add('active');
+        }
+    });
+});
+
+closebtn.forEach((btn) => {
+    btn.addEventListener('click', () => {
+        btn.closest('.modal-wrap').classList.remove('active');
+    });
+});
+
+modal.forEach((newpage) => {
+    newpage.addEventListener('click', (e) =>{
+    if(e.target === newpage){
+        newpage.classList.remove('active');
+    }
+    });
+});

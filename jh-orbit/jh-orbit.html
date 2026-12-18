@@ -613,6 +613,132 @@
             </div>
         </section>
     </main>
+       
+    <div class="modal-wrap" id="plus-I">
+        <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="modal-lib-title">
+            <div class="modal-top">
+                <h3 class="library-title" id="modal-lib-title">새 지식 추가</h3>
+                <button type="button" class="modal-close-btn" aria-label="닫기">✕</button>
+            </div>
+            <p class="library-desc">팀의 문서와 도구를 연결해 AI가 참고할 지식을 등록하세요.</p>
+            
+            <div class="modal-body">
+                <div class="modal-input-group">
+                    <label for="doc-name" class="modal-label">자료 이름</label>
+                    <input type="text" id="doc-name" class="modal-input" placeholder="예: 2026년 4분기 마케팅 전략">
+                </div>
+                <div class="modal-input-group">
+                    <label for="doc-source" class="modal-label">연결할 도구</label>
+                    <select id="doc-source" class="modal-select">
+                        <option value="Notion">Notion</option>
+                        <option value="Google Drive">Google Drive</option>
+                        <option value="Slack">Slack</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="modal-bottom">
+                <button type="button" class="change-name-btn modal-close-btn">취소</button>
+                <button type="button" class="btn-add modal-close-btn">추가하기</button>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal-wrap" id="plus-agent">
+        <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="modal-agent-title">
+            <div class="modal-top">
+                <h3 class="library-title" id="modal-agent-title">새 AI 에이전트 만들기</h3>
+                <button type="button" class="modal-close-btn" aria-label="닫기">✕</button>
+            </div>
+            <p class="library-desc">팀의 지식을 활용해 역할별로 일하는 AI 동료를 구성하세요.</p>
+            
+            <div class="modal-body">
+                <div class="modal-input-group">
+                    <label for="agent-name" class="modal-label">에이전트 이름</label>
+                    <input type="text" id="agent-name" class="modal-input" placeholder="예: 데이터 분석 에이전트">
+                </div>
+                <div class="modal-input-group">
+                    <label for="agent-role" class="modal-label">역할 및 지시사항</label>
+                    <input type="text" id="agent-role" class="modal-input" placeholder="예: 주간 매출 데이터를 요약하고 인사이트를 도출해요.">
+                </div>
+                <div class="modal-input-group">
+                    <label for="agent-ref" class="modal-label">참고 지식 선택</label>
+                    <select id="agent-ref" class="modal-select">
+                        <option value="2026년 4분기 프로젝트 계획">2026년 4분기 프로젝트 계획</option>
+                        <option value="브랜드 가이드 v2">브랜드 가이드 v2</option>
+                        <option value="제품 FAQ">제품 FAQ</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="modal-bottom">
+                <button type="button" class="change-name-btn modal-close-btn">취소</button>
+                <button type="button" class="btn-add modal-close-btn">생성하기</button>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="modal-wrap" id="plus-workflow">
+        <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="modal-wf-title">
+            <div class="modal-top">
+                <h3 class="library-title" id="modal-wf-title">새 워크플로 만들기</h3>
+                <button type="button" class="modal-close-btn" aria-label="닫기">✕</button>
+            </div>
+            <p class="library-desc">실행 조건과 작업을 설정해 반복 업무를 자동화하세요.</p>
+            
+            <div class="modal-body">
+                <div class="modal-input-group">
+                    <label for="wf-name" class="modal-label">워크플로 이름</label>
+                    <input type="text" id="wf-name" class="modal-input" placeholder="예: 신규 고객 환영 메일 발송">
+                </div>
+                <div class="modal-input-group">
+                    <label for="wf-trigger" class="modal-label">트리거 (실행 조건)</label>
+                    <select id="wf-trigger" class="modal-select">
+                        <option value="새로운 응답이 등록되면">새로운 응답이 등록되면</option>
+                        <option value="매주 월요일 · 오전 9:00">매주 월요일 · 오전 9:00</option>
+                        <option value="새 문의가 접수되면">새 문의가 접수되면</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="modal-bottom">
+                <button type="button" class="change-name-btn modal-close-btn">취소</button>
+                <button type="button" class="btn-add modal-close-btn">만들기</button>
+            </div>
+        </div>
+    </div>
+
+   
+    <div class="modal-wrap" id="plus-member">
+        <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="modal-member-title">
+            <div class="modal-top">
+                <h3 class="library-title" id="modal-member-title">팀 멤버 초대</h3>
+                <button type="button" class="modal-close-btn" aria-label="닫기">✕</button>
+            </div>
+            <p class="library-desc">함께 협업할 팀원의 이메일과 접근 권한을 설정하세요.</p>
+            
+            <div class="modal-body">
+                <div class="modal-input-group">
+                    <label for="member-email" class="modal-label">초대할 이메일</label>
+                    <input type="email" id="member-email" class="modal-input" placeholder="colleague@example.com">
+                </div>
+                <div class="modal-input-group">
+                    <label for="member-role" class="modal-label">역할 설정</label>
+                    <select id="member-role" class="modal-select">
+                        <option value="멤버">멤버 (일반 편집 권한)</option>
+                        <option value="관리자">관리자 (설정 및 멤버 관리)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="modal-bottom">
+                <button type="button" class="change-name-btn modal-close-btn">취소</button>
+                <button type="button" class="btn-add modal-close-btn">초대 보내기</button>
+            </div>
+        </div>
+    </div>
 
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script>
